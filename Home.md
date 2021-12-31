@@ -1,5 +1,3 @@
-
-Name:Basavaraj sangappa patil
-Roll no:308
-Hobbies:playing,Reading books
-My team no:16
+|Name|Rool no|Hobbies|Team no|
+|----|------|-------|------|
+|Basavaraj patil|308|playing and Readini storys|16|
