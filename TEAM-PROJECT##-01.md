@@ -39,7 +39,7 @@
   Problem definitions versions 1.2
      Design a table mounted LED digital clock for comany having a circular shape and able to do accuret time showing and alaraming process and easily protable.The clock must be 250g of weight and having volume 240,94,40mm material used is non toxic and coloured should be in Block colour and cost of the clock should be only RS-4000 INR
 
- ###  1.3 Stablish Functions
+ ###  1.3 Establish Functions
    Prepare a list of Functions
  |SLNO|FUNCTIONS|
  |----|---------|
@@ -51,5 +51,5 @@
  |6|It should indicator to si
 gnal when tha alamar clock rings alaram light flashes slowly|
 
-  Problem definitions versions 1.3
+  Problem definitions versions 1.3 
          Designer a table mounted LED digital clock for company having a circular shape and able to do accurate time showing alaraming process and easily portable,The clock must be 250g of weight and have a volume 240-94-40mm and material used is non-toxic and coloured should be in black colour and cost of the clock should be only RS-4000 and it should be efficiat and durablr for 6 to 8 use Alaram functions,Snooze function,Night mode as defalult,Levels of brightness adjustable and it should indicate to signal when the alaram clock riges alwas alaram light flashes slowly to customer.  
