@@ -6,7 +6,7 @@
   |1|Do you want mounted or table top clock|Table mounted|
   |2|What is your budget|RS 4000 INR|
   | 3|Do you prefer any design or shape|Circular|
-   | 4|What size of the clock you ne8ed|240,93,40mm (larger then other stor)|
+   | 4|What size of the clock you need|240,93,40mm (larger then other store)|
  | 5|Do you want alarm in it|Ye8s|
   | 6|What should be the maximum weight of the clock|250g |
   |7 |Clock should be fixed or portable|The clock should be portable|
