@@ -19,7 +19,7 @@
   |SLNO|OBJECTIVES|
   |----|----------|
   |1|clock should be table mounted|
-  |2|clock should be in cicular shap|
+  |2|clock should be in cicular shape|
   |3|clock should have alamar in it|
   |4|Clock should be portableL|
 
