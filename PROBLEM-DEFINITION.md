@@ -1,20 +1,20 @@
            An old watch manufacture wantes to install unique kinetic clock in the lounge are of their manufacture unit.Company being known for its history and quality.They prefer to show case a functioning INGNIT LED DIGITALO CLOCK you are supposed to build aLEDDigital clock for the company.
                                           
-  ## Question to the client
+  ## 1.1 Question to the client
   |SLNO|QUESTIONS|ANSWERS|
   |----|---------|-------|
   |1|Do you want mounted or table top clock|Table mounted|
   |2|What is your budget|RS 4000 INR|
   | 3|Do you prefer any design or shape|Circular|
    | 4|What size of the clock you need|240,93,40mm (larger then other store)|
- 
+   |5|Do you want alaram in it |
   | 6|What should be the maximum weight of the clock|250g |
   |7 |Clock should be fixed or portable|The clock should be portable|
   |8|What other features are expected?|it shod have a 12&24H Switchable,Alaram function,Snoze function(5-60 min),Night mood,3 level of brightnees(high,medium,low)|
   |9|Which type of materieal would toxic or non toxic|Non toxic|
   |10|Which colour clock should have|Black|
    
- ##  1.1 Idententify Clients Objectives 
+ ##  1.2 Idententify Clients Objectives 
  ### Step-1 Prepare a list of digital of desigh objective 
   |SLNO|OBJECTIVES|
   |----|----------|
@@ -26,8 +26,8 @@
   Problem definition version 1.1
          Design a table mounted LED digital clock for company waving circular shap and able to do accurate time show and alaraming process and easily portable
 
-   ###  Step 2:Prepar a list of design constraints
-  |SLNO|COUNSTRAINTS|
+   ## 1.2 Identifying client's constraints 
+  |SLNO|CONSTRAINTS|
   |----|------------|
   |1|Cost of the clock should be RS-4000 INR|
   |2|Size of the clock should be 240*94*40mm|
@@ -39,8 +39,7 @@
   Problem definitions versions 1.2
      Design a table mounted LED digital clock for comany having a circular shape and able to do accuret time showing and alaraming process and easily protable.The clock must be 250g of weight and having volume 240,94,40mm material used is non toxic and coloured should be in Block colour and cost of the clock should be only RS-4000 INR
 
- ###  1.3 Establish Functions
-   Prepare a list of Functions
+ ###  1.3 identifying client's Functions 
  |SLNO|FUNCTIONS|
  |----|---------|
  |1|Alaram functions|
